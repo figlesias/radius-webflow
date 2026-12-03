@@ -5,7 +5,7 @@ var statesData = {
     "id": "01",
     "properties": {
       "name": "Alabama",
-      "status": 0,
+      "status": 2,
     },
     "geometry": {
       "type": "Polygon",
